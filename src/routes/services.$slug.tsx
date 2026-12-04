@@ -280,7 +280,7 @@ function ServiceDetailPage() {
               <ArrowRight className="h-4 w-4" />
             </Link>
             <a
-              href={`https://wa.me/923317962794?text=${encodeURIComponent(`Hi Nasib, I'm interested in ${service.title} for my business.`)}`}
+              href={`https://wa.me/923062320099?text=${encodeURIComponent(`Hi Nasib, I'm interested in ${service.title} for my business.`)}`}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-xl border border-emerald-600/30 bg-emerald-50 text-emerald-800 px-6 py-3 text-xs sm:text-sm font-semibold hover:bg-emerald-100 transition min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#087F8C]"

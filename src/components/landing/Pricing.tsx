@@ -664,7 +664,7 @@ export function Pricing({
                     <ArrowRight className="h-4 w-4" />
                   </Link>
                   <a
-                    href={`https://wa.me/923317962794?text=${encodeURIComponent("Hi Nasib, I would like to discuss a Custom Digital Solution for my business.")}`}
+                    href={`https://wa.me/923062320099?text=${encodeURIComponent("Hi Nasib, I would like to discuss a Custom Digital Solution for my business.")}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 rounded-xl border border-emerald-600/25 bg-emerald-50 px-5 py-3 text-xs sm:text-sm font-medium text-emerald-800 hover:bg-emerald-100 transition min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#087F8C]"
@@ -726,7 +726,7 @@ export function Pricing({
 
           <div className="mt-10 flex flex-wrap justify-center items-center gap-3 text-center">
             <a
-              href={`https://wa.me/923317962794?text=${encodeURIComponent("Hi Nasib, I would like to get a custom quote for my project.")}`}
+              href={`https://wa.me/923062320099?text=${encodeURIComponent("Hi Nasib, I would like to get a custom quote for my project.")}`}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-xl bg-[#087F8C] px-6 py-3 text-xs sm:text-sm font-semibold text-white hover:bg-[#066570] transition shadow-xs min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#087F8C]"

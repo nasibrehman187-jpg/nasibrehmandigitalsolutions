@@ -182,7 +182,7 @@ export function Contact({ as = "h2" }: { as?: "h1" | "h2" }) {
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
                     <a
-                      href={`tel:${CONTACT_INFO.phoneRaw}`}
+                      href={`tel:${CONTACT_INFO.phoneTel}`}
                       className="flex items-center gap-2.5 p-2.5 rounded-lg bg-white/5 border border-white/10 text-xs text-[#D1DCE8] hover:text-white transition min-h-[44px]"
                     >
                       <Phone className="h-3.5 w-3.5 text-[#2DD4BF] shrink-0" />

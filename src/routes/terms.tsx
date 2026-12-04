@@ -154,12 +154,12 @@ function TermsPage() {
                 <Mail className="h-4 w-4 text-[#087F8C]" /> nasibrehman187@gmail.com
               </a>
               <a
-                href="https://wa.me/923317962794"
+                href="https://wa.me/923062320099"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-xl border border-emerald-600/30 bg-emerald-50 text-emerald-800 px-4 py-2.5 hover:bg-emerald-100 transition min-h-[44px]"
               >
-                <MessageSquare className="h-4 w-4 text-emerald-600" /> WhatsApp: +92 331 7962794
+                <MessageSquare className="h-4 w-4 text-emerald-600" /> WhatsApp: +92 306 2320099
               </a>
             </div>
           </section>
